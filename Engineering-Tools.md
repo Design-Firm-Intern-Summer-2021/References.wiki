@@ -22,7 +22,10 @@ https://github.com/
 SourceTree
 https://www.sourcetreeapp.com/
 
-## Desktop Editor
+## Desktop Editors
+Arduino Previous Releases IDE
+https://www.arduino.cc/en/Main/OldSoftwareReleases#previous
+
 Microsoft Visual Studio Code (VSC)
 https://code.visualstudio.com/Download
 
