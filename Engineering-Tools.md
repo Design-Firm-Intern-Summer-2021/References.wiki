@@ -32,3 +32,5 @@ https://code.visualstudio.com/Download
 Arduino Extension for VSC
 https://marketplace.visualstudio.com/items?itemName=vsciot-vscode.vscode-arduino
 
+## Desktop Model Rendering Engine
+https://www.blender.org/download/
