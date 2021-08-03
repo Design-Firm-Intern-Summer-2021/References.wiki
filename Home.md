@@ -30,5 +30,3 @@ https://code.visualstudio.com/Download
 Arduino Extension for VSC
 https://marketplace.visualstudio.com/items?itemName=vsciot-vscode.vscode-arduino
 
-IES Profile
-https://docs.unrealengine.com/4.26/en-US/BuildingWorlds/LightingAndShadows/IESLightProfiles/
