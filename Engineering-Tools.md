@@ -26,14 +26,18 @@ SourceTree
 https://www.sourcetreeapp.com/
 
 ## Desktop Editors
-Arduino Previous Releases IDE
+Arduino IDE for Previous Releases
 https://www.arduino.cc/en/Main/OldSoftwareReleases#previous
 
+FREE Editor for PC
 Microsoft Visual Studio Code (VSC)
 https://code.visualstudio.com/Download
 
 Arduino Extension for VSC
 https://marketplace.visualstudio.com/items?itemName=vsciot-vscode.vscode-arduino
+
+FREE Editor for Mac
+https://macromates.com/
 
 ## Desktop Model Rendering Engine
 https://www.blender.org/download/
