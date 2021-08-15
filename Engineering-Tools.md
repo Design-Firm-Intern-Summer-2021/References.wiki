@@ -40,10 +40,10 @@ FREE Editor for Mac
 https://macromates.com/
 
 ## UCI Software
+https://sites.google.com/a/uci.edu/hssoe-computer-labs/computer-labs/software-list?authuser=0
 
 ## UCI Autodesk License
 https://knowledge.autodesk.com/search-result/caas/simplecontent/content/guide-to-the-education-program-verification-process.html
-https://sites.google.com/a/uci.edu/hssoe-computer-labs/computer-labs/software-list?authuser=0
 
 1st option
 Students - you can use a confirmation letter, tuition receipt, student ID, or transcript
