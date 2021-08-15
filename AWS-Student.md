@@ -11,3 +11,6 @@ https://aws.amazon.com/about-aws/whats-new/2015/05/aws-educate-students-and-educ
 
 ## AWS Cloud9
 https://docs.aws.amazon.com/cloud9/latest/user-guide/what-can-i-do.html
+
+## AWS Technical Support
+https://aws.amazon.com/contact-us/
