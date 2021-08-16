@@ -16,3 +16,7 @@ https://techexplorations.com/guides/esp32/begin/digitalout/
 ### 2) PWM output experiment using an LED
 https://techexplorations.com/guides/esp32/begin/pwm/
 
+## What causes a PCB to fail?
+Image result
+Environmental Factors: Exposure to heat, dust and moisture, accidental impact (drops and falls), and power overloads/surges can be causes of circuit board failure. However, the most damaging cause of premature circuit board failure is electrostatic discharge (ESD) at the assembly stage.
+
