@@ -4,3 +4,6 @@ https://circuitdigest.com/microcontroller-projects/esp32-pwm-tutorial-controllin
 ## ESP32 PWM with Arduino IDE (Analog Output)
 https://randomnerdtutorials.com/esp32-pwm-arduino-ide/
 
+## PWM With ESP32 | Dimming LED With PWM on ESP 32 With Arduino IDE## 
+https://www.instructables.com/PWM-With-ESP32-Dimming-LED-With-PWM-on-ESP-32-With/
+
