@@ -8,6 +8,8 @@ https://randomnerdtutorials.com/esp32-pwm-arduino-ide/
 https://www.instructables.com/PWM-With-ESP32-Dimming-LED-With-PWM-on-ESP-32-With/
 
 ## Watch in sequence
+https://techexplorations.com/so/esp32fbpev/
+
 ### 1) Digital output experiment using an LED
 https://techexplorations.com/guides/esp32/begin/digitalout/
 
