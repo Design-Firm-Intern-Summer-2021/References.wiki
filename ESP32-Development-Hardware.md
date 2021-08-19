@@ -10,6 +10,9 @@ https://www.amazon.com/DSD-TECH-SH-U09C5-Converter-Support/dp/B07WX2DSVB/
 ## M5Stack Core 2 Documentation
 https://docs.m5stack.com/en/core/core2
 
-## M5Stack Core 2 AWS IoT Kit Documentation
+### M5Stack Core 2 AWS IoT Kit Documentation
 https://devices.amazonaws.com/detail/a3G0h000007djMLEAY/M5Stack-Core2-ESP32-IoT-Development-Kit-for-AWS
 https://aws.amazon.com/iot/edukit/
+
+### Getting Started
+https://edukit.workshop.aws/en/getting-started.html
